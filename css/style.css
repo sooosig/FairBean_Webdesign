@@ -1,26 +1,36 @@
 body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     background-color: #edddc3;
     color: #45240e;
+
+}
+
+main {
+    flex-grow: 1;
+    flex-shrink: 0;
+    flex-basis: auto;
+    background-color: rgb(175, 175, 175);
 }
 
 
 /* Navigation */
 #navigation {
-border: 3px, solid, black;
 background-color: #d6e5c0;
-display: flex;;
+display: flex;
 justify-content: space-between;
 align-items: center;
 }
 
 #navrechts ul {
+    padding-right: 20px;
     list-style-type: none;
     display: flex;
     justify-content: right;
     text-decoration: none;
     color: #45240e; 
     gap: 30px;
-    border: 3px, solid, black;
 }
 
 #navlinks {
@@ -45,7 +55,7 @@ align-items: center;
 }
 
 #herosection {
-    border: 3px, solid, red;
+    border: 3px solid red;
     display: flex;
     justify-content: space-around;
 
@@ -61,6 +71,29 @@ footer ul {
 }
 
 
-button {
+button, button .container {
     background-color: #d6e5c0;
+    margin-top: 30px;
+    margin-left: 200px;
+}
+
+
+/* Blogbeiträge Container */
+
+.container-area {
+    margin: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 40px 80px;
+}
+
+.container {
+    padding: 30px;
+    list-style: none;
+    height: 100px;
+    width: 300px;
+    border: 3px solid #45240e;
+    border-radius: 10px;
+    background-color: beige;
 }
